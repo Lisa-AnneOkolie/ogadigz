@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ogadigz | clipping agency</title>
+<meta name="description" content="We turn long videos, streams and podcasts into short clips people actually watch.">
+<meta name="theme-color" content="#101010">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--lime:#C6FF3B;--ink:#101010;--purple:#8A3FFC;--paper:#F5F3EE;--bg:#101010;--fg:#F5F3EE;color-scheme:dark;
+--display:"Bangers","Impact","Arial Black",sans-serif;--body:"Archivo","Helvetica Neue",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101010;--fg:#F5F3EE}}
+:root[data-theme="dark"]{--bg:#101010;--fg:#F5F3EE}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--fg);font:500 1.05rem/1.55 var(--body);overflow-x:hidden;
+background-image:radial-gradient(rgba(138,63,252,.22) 1.5px,transparent 1.6px);background-size:18px 18px}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{padding:clamp(40px,9vw,90px) 0 40px;text-align:center;position:relative}
+h1{font:400 clamp(4.2rem,21vw,13rem)/.9 var(--display);color:var(--lime);letter-spacing:.01em;
+text-shadow:.04em .04em 0 var(--purple),.08em .08em 0 #000;display:flex;justify-content:center;flex-wrap:wrap}
+h1 span{display:inline-block;animation:pop .6s cubic-bezier(.2,1.6,.4,1) both}
+h1 span:nth-child(1){transform:rotate(-6deg);animation-delay:.05s}
+h1 span:nth-child(2){transform:rotate(4deg) translateY(-.05em);animation-delay:.12s}
+h1 span:nth-child(3){transform:rotate(-3deg);animation-delay:.19s}
+h1 span:nth-child(4){transform:rotate(7deg) translateY(.04em);animation-delay:.26s}
+h1 span:nth-child(5){transform:rotate(-5deg);animation-delay:.33s}
+h1 span:nth-child(6){transform:rotate(3deg) translateY(-.06em);animation-delay:.4s}
+h1 span:nth-child(7){transform:rotate(-7deg);animation-delay:.47s}
+@keyframes pop{from{opacity:0;transform:scale(.2) rotate(30deg)}}
+.tag{display:inline-block;margin-top:22px;background:var(--purple);color:#fff;font:400 clamp(1.4rem,4.5vw,2.4rem)/1 var(--display);
+padding:.35em .8em;border:3px solid #000;box-shadow:5px 5px 0 var(--lime);transform:rotate(-2deg);letter-spacing:.04em}
+.sub{max-width:560px;margin:26px auto 0;font-size:1.2rem}
+.doodle{position:absolute;pointer-events:none}
+.d1{left:2%;top:14%;width:clamp(44px,8vw,90px);transform:rotate(-14deg)}
+.d2{right:3%;top:10%;width:clamp(44px,8vw,90px);transform:rotate(12deg)}
+.d3{right:8%;bottom:2%;width:clamp(60px,11vw,130px)}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;font:400 1.6rem/1 var(--display);letter-spacing:.04em;padding:.6em 1.1em;border:3px solid #000;background:var(--paper);color:var(--ink);text-decoration:none;box-shadow:5px 5px 0 var(--purple);transition:transform .15s}
+.btn.go{background:var(--lime)}
+.btn:hover{transform:translate(-2px,-2px)}
+section.block{padding:50px 0;border-top:4px dashed var(--purple)}
+h2{font:400 clamp(2.4rem,7vw,4.2rem)/1 var(--display);color:var(--lime);letter-spacing:.02em;margin-bottom:20px;text-shadow:3px 3px 0 var(--purple)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);color:var(--ink);border:4px solid #000;padding:22px;box-shadow:7px 7px 0 var(--purple)}
+.card:nth-child(2){background:var(--lime);box-shadow:7px 7px 0 #000;transform:rotate(1deg)}
+.card:nth-child(1){transform:rotate(-1deg)}
+.card h3{font:400 1.9rem/1 var(--display);letter-spacing:.03em;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips span{font:400 1.5rem/1 var(--display);letter-spacing:.04em;padding:.5em .9em;border:3px solid #000;box-shadow:4px 4px 0 #000}
+.chips span:nth-child(3n+1){background:var(--lime);color:var(--ink);transform:rotate(-2deg)}
+.chips span:nth-child(3n+2){background:var(--purple);color:#fff;transform:rotate(1.5deg)}
+.chips span:nth-child(3n){background:var(--paper);color:var(--ink);transform:rotate(-1deg)}
+.steps{list-style:none;padding:0;display:grid;gap:16px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:16px;align-items:center;font-size:1.2rem;font-weight:700}
+.steps li::before{content:counter(s);flex:none;display:grid;place-items:center;width:3rem;height:3rem;background:var(--lime);color:var(--ink);font:400 1.8rem var(--display);border:3px solid #000;box-shadow:3px 3px 0 var(--purple);border-radius:50%}
+.bubble{background:var(--paper);color:var(--ink);border:4px solid #000;padding:24px 26px;max-width:680px;box-shadow:7px 7px 0 var(--purple);font-weight:700;font-size:1.2rem}
+.bubble strong{background:var(--lime);padding:0 .3em}
+.bubble .btn{margin-top:16px;font-size:1.4rem}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.links a{display:inline-block;font:400 1.6rem/1 var(--display);letter-spacing:.04em;text-decoration:none;padding:.5em 1em;border:3px solid #000;box-shadow:5px 5px 0 #000;transition:transform .15s}
+.links a:nth-child(1){background:var(--lime);color:var(--ink);transform:rotate(-2deg);box-shadow:5px 5px 0 var(--purple)}
+.links a:nth-child(2){background:var(--purple);color:#fff;transform:rotate(1.5deg);box-shadow:5px 5px 0 var(--lime)}
+.links a:nth-child(3){background:var(--paper);color:var(--ink);transform:rotate(-1deg);box-shadow:5px 5px 0 var(--purple)}
+.links a:nth-child(4){background:var(--ink);color:var(--lime);border-color:var(--lime);transform:rotate(2deg);box-shadow:5px 5px 0 var(--purple)}
+.links a:hover{transform:translate(-3px,-3px)}
+footer{padding:30px 0 50px;text-align:center;opacity:.75;font-weight:700}
+[hidden]{display:none!important}
+.page{padding:clamp(30px,6vw,60px) 20px 50px}
+.back{display:inline-block;margin-bottom:22px;font:400 1.4rem/1 var(--display);letter-spacing:.04em;text-decoration:none;color:var(--lime)}
+.page h1{display:block;text-align:left;font-size:clamp(3rem,12vw,6.5rem);margin-bottom:10px}
+.lead{max-width:560px;font-size:1.2rem;margin-bottom:28px}
+form{display:grid;gap:18px;max-width:640px;background:var(--paper);color:var(--ink);border:4px solid #000;padding:26px;box-shadow:7px 7px 0 var(--purple)}
+label{display:grid;gap:6px;font-weight:700}
+input,select,textarea{font:500 1.05rem var(--body);padding:.6em .7em;border:3px solid #000;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;display:grid;gap:8px}
+legend{font-weight:700;margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{display:flex;gap:8px;align-items:center;font-weight:500;border:3px solid #000;padding:.4em .7em;background:#fff}
+.opts input{width:auto}
+.out{max-width:640px;margin-top:24px}
+.out textarea{min-height:180px;margin-top:12px}
+.out .btn{margin-right:10px}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.d3{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div data-view="home">
+<header class="hero">
+  <svg class="doodle d1" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l13 31 33 3-25 22 8 33-29-18-29 18 8-33L4 38l33-3z" fill="#C6FF3B" stroke="#000" stroke-width="5" stroke-linejoin="round"/></svg>
+  <svg class="doodle d2" viewBox="0 0 100 100" aria-hidden="true"><path d="M58 2L18 56h26l-8 42 46-58H52z" fill="#8A3FFC" stroke="#000" stroke-width="5" stroke-linejoin="round"/></svg>
+  <svg class="doodle d3" viewBox="0 0 140 60" aria-hidden="true"><path d="M4 30q14-28 28 0t28 0 28 0 28 0" fill="none" stroke="#C6FF3B" stroke-width="9" stroke-linecap="round"/></svg>
+  <div class="wrap">
+    <h1 aria-label="ogadigz"><span>o</span><span>g</span><span>a</span><span>d</span><span>i</span><span>g</span><span>z</span></h1>
+    <p class="tag">We clip. You blow up.</p>
+    <p class="sub">A video clipping agency that turns your long videos, streams and podcasts into short clips people actually watch.</p>
+    <div class="cta"><a class="btn go" href="#get-clips">Get clips</a><a class="btn" href="#clip-for-us">Clip for us</a></div>
+  </div>
+</header>
+
+<main>
+<section class="block" id="work"><div class="wrap">
+  <h2>What we do</h2>
+  <div class="cards">
+    <div class="card"><h3>Find the moment</h3><p>We watch the whole thing so you don’t have to, and pull out the parts worth sharing.</p></div>
+    <div class="card"><h3>Cut it to win</h3><p>Vertical framing, captions, hooks and pacing built for TikTok, Reels and Shorts.</p></div>
+    <div class="card"><h3>Deliver on time</h3><p>Clips arrive on a schedule, and every one is checked before it reaches you.</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="who"><div class="wrap">
+  <h2>Who we clip for</h2>
+  <div class="chips"><span>Podcasters</span><span>Streamers</span><span>YouTubers</span><span>Coaches</span><span>Course creators</span><span>Brands</span></div>
+</div></section>
+
+<section class="block" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>Send us your long video or a link to your channel.</li>
+    <li>We cut the best moments and review every clip.</li>
+    <li>You post the clips and watch them travel.</li>
+  </ol>
+</div></section>
+
+<section class="block" id="pricing"><div class="wrap">
+  <h2>Pricing</h2>
+  <div class="bubble">Pay <strong>per clip</strong> or on a <strong>monthly plan</strong>. Tell us how many clips you want and we’ll send a quote.</div>
+</div></section>
+
+<section class="block" id="join"><div class="wrap">
+  <h2>Clip for us</h2>
+  <div class="bubble">Fast editor with an eye for the good bit? We’re building a team of clippers in Nigeria, <strong>paid in naira</strong>. Start with a paid test task.
+  <br><a class="btn go" href="#clip-for-us">Apply to clip</a></div>
+</div></section>
+
+<section class="block" id="contact"><div class="wrap">
+  <h2>Let’s talk</h2>
+  <div class="bubble">Message <strong id="handle">@ogadigz</strong> with a link to your content and how many clips you need.</div>
+  <div class="links" id="links"></div>
+</div></section>
+</main></div>
+
+<div data-view="get-clips" hidden><main class="wrap page">
+<a class="back" href="#">Back home</a>
+<h1>Get clips</h1>
+<p class="lead">Tell us about your content and how many clips you want. We’ll send you a quote.</p>
+<form data-title="Clip request">
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<label>Your name<input name="Name" required autocomplete="name"></label>
+<label>Link to your channel or video<input name="Content link" type="url" placeholder="https://" required></label>
+<label>What do you make?<select name="Content type"><option>Podcast</option><option>Live streams</option><option>YouTube videos</option><option>Courses or webinars</option><option>Brand content</option><option>Something else</option></select></label>
+<fieldset><legend>Where will you post?</legend><div class="opts"><label><input type="checkbox" name="Platforms" value="TikTok">TikTok</label><label><input type="checkbox" name="Platforms" value="Reels">Reels</label><label><input type="checkbox" name="Platforms" value="Shorts">Shorts</label><label><input type="checkbox" name="Platforms" value="X">X</label></div></fieldset>
+<label>Clips per month<select name="Clips per month"><option>Not sure yet</option><option>10 to 20</option><option>20 to 40</option><option>40 or more</option></select></label>
+<label>Anything we should know?<textarea name="Notes"></textarea></label>
+<label>Your email or handle<input name="Contact" required></label>
+<button class="btn go" type="submit">Get my quote</button>
+</form>
+<div class="out" hidden><div class="bubble"><span class="first">Almost done. Copy this message and send it to <strong class="h"></strong>.</span><span class="sent" hidden><strong>Got it, your details are in.</strong> We’ll message you soon. Want it faster? Send this to <strong class="h"></strong>.</span><textarea readonly aria-label="Your message"></textarea><br><button class="btn go copy" type="button">Copy message</button><a class="btn mail" hidden>Email it</a></div></div>
+</main></div>
+
+<div data-view="clip-for-us" hidden><main class="wrap page">
+<a class="back" href="#">Back home</a>
+<h1>Clip for us</h1>
+<p class="lead">We’re building a team of clippers in Nigeria. You get paid in naira, and every new clipper starts with a paid test task.</p>
+<form data-title="Clipper application">
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<label>Your name<input name="Name" required autocomplete="name"></label>
+<label>Where are you based?<input name="Location" placeholder="City, state" required></label>
+<label>Link to your best clips<input name="Portfolio" type="url" placeholder="https://" required></label>
+<label>Editing tools you use<input name="Tools" placeholder="CapCut, Premiere, DaVinci..."></label>
+<label>Experience<select name="Experience"><option>Just starting</option><option>Under 1 year</option><option>1 to 3 years</option><option>3+ years</option></select></label>
+<label>Hours per week<select name="Hours per week"><option>Under 10</option><option>10 to 20</option><option>20 or more</option></select></label>
+<label>Your rate per clip in naira (optional)<input name="Rate per clip" inputmode="numeric" placeholder="e.g. 10000"></label>
+<label>WhatsApp number or email<input name="Contact" required></label>
+<button class="btn go" type="submit">Apply</button>
+</form>
+<div class="out" hidden><div class="bubble"><span class="first">Almost done. Copy this message and send it to <strong class="h"></strong>.</span><span class="sent" hidden><strong>Got it, your details are in.</strong> We’ll message you soon. Want it faster? Send this to <strong class="h"></strong>.</span><textarea readonly aria-label="Your message"></textarea><br><button class="btn go copy" type="button">Copy message</button><a class="btn mail" hidden>Email it</a></div></div>
+</main></div>
+
+<footer><div class="wrap">ogadigz. Clips that travel.</div></footer>
+
+<script>
+/* ===== EDIT ME ===== */
+const HANDLE = "@ogadigz";
+const LINKS = { Instagram: "", TikTok: "", X: "", Discord: "" }; /* paste full URLs, e.g. https://instagram.com/ogadigz */
+/* ==================== */
+document.querySelectorAll("#handle,.h").forEach(n => n.textContent = HANDLE);
+const box = document.getElementById("links");
+Object.entries(LINKS).forEach(([name, url]) => {
+  const a = document.createElement("a");
+  a.textContent = name;
+  a.href = url || "#contact";
+  if (url) { a.target = "_blank"; a.rel = "noopener"; } else { a.title = "Link coming soon"; a.addEventListener("click", e => e.preventDefault()); }
+  box.appendChild(a);
+});
+</script>
+<script>
+/* ===== EDIT ME ===== */
+const EMAIL = ""; /* add an email to show an Email it button on the forms */
+const SHEET_URL = ""; /* paste your Google Apps Script web app URL here (ends in /exec) */
+/* ==================== */
+const VIEWS = ["get-clips", "clip-for-us"];
+function route() {
+  const h = location.hash.slice(1), v = VIEWS.includes(h) ? h : "home";
+  document.querySelectorAll("[data-view]").forEach(s => s.hidden = s.dataset.view !== v);
+  const t = v === "home" && h && document.getElementById(h);
+  if (t) t.scrollIntoView(); else scrollTo(0, 0);
+}
+addEventListener("hashchange", route);
+route();
+document.querySelectorAll("form").forEach(f => f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const fd = new FormData(f), keys = [...new Set(fd.keys())].filter(k => k !== "website");
+  const txt = f.dataset.title + "\n\n" + keys.map(k => k + ": " + (fd.getAll(k).join(", ") || "-")).join("\n");
+  const o = f.nextElementSibling, btn = f.querySelector("button[type=submit]");
+  let sent = false;
+  if (SHEET_URL) {
+    btn.disabled = true;
+    const body = new URLSearchParams({ Form: f.dataset.title, website: fd.get("website") || "" });
+    keys.forEach(k => body.set(k, fd.getAll(k).join(", ")));
+    try { await fetch(SHEET_URL, { method: "POST", mode: "no-cors", body }); sent = true; } catch (err) {}
+    btn.disabled = false;
+  }
+  o.querySelector(".first").hidden = sent;
+  o.querySelector(".sent").hidden = !sent;
+  o.hidden = false;
+  o.querySelector("textarea").value = txt;
+  const m = o.querySelector(".mail");
+  m.hidden = !EMAIL;
+  if (EMAIL) m.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(f.dataset.title) + "&body=" + encodeURIComponent(txt);
+  o.scrollIntoView({ behavior: "smooth" });
+}));
+document.querySelectorAll(".copy").forEach(b => b.onclick = async () => {
+  const t = b.closest(".out").querySelector("textarea");
+  try { await navigator.clipboard.writeText(t.value); b.textContent = "Copied"; } catch (e) { t.select(); b.textContent = "Select and copy"; }
+});
+</script>
+</body>
+</html>
