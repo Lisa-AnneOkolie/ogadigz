@@ -1,2 +1,2 @@
 # ogadigz
-The Internet's Playground
+clipping agency
